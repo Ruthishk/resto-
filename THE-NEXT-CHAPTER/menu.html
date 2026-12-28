@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu | The Next Chapter</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Manrope:wght@400;700&display=swap">
+<link rel="stylesheet" href="styles.css"></head><body>
+<!-- HEADER (filled by common.js) -->
+<header></header>
+<main>
+<!-- MENU INTRODUCTION -->
+<section class="wrap"><h1>Discover Our Menu.</h1><p>Explore the flavours, follow your cravings, and let the next chapter begin. <b><span id="total"></span> dishes</b> on the menu.</p>
+<!-- SEARCH AND FILTERS -->
+<div class="filters"><input id="search" type="search" placeholder="Search for your favourite dish..." aria-label="Search dishes">
+<div id="types" class="chips" aria-label="Dietary filter"></div><div id="cats" class="chips" aria-label="Category filter"></div>
+<button id="clear">CLEAR FILTERS</button></div>
+<p id="count" aria-live="polite"></p>
+<!-- DISH CARDS -->
+<div class="grid" id="grid"></div></section>
+</main>
+<!-- FOOTER (filled by common.js) -->
+<footer></footer>
+<script src="site-config.js"></script><script src="menu-data.js"></script><script src="common.js"></script><script src="menu.js"></script>
+</body></html>
